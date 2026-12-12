@@ -1,6 +1,4 @@
-# Airow Farsi Chat Hub
 
-خب شروع به ساختش کن، برای موارد آینده‌ای که گفتم جای خالی بزار مثل اینماد اینا، و فعلا سراغ دیتابیس نرو فقط فرانت درست کن، طبق نقشه‌ای که تو چت بحث کردیم پیش برو. یه چیز تقریبا ساده درست کن که سریع هم باشه.
 
 Product: «آیرو AI» (Airo AI) — a simple Persian (fa, RTL) AI chat service website, modelled on samimai.app: one chat, monthly plans, little content. The attached proposal (design_and_seo_strategy_proposal.md) is the agreed plan; follow it for pages, SEO and indexing policy.
 
