@@ -16,6 +16,72 @@ Product: «آیرو AI» (Airo AI) — a simple Persian (fa, RTL) AI chat servic
 - Don't claim unverified things like guaranteed uptime, «بدون فیلتر» or speed promises.
 
 
+
+```markdown
+# راهنمای راه‌اندازی و اجرای لوکال پروژه آیرو AI (Airo AI)
+
+این پروژه یک وب‌اپلیکیشن تمام‌عیار با **React 19**، **TanStack Start (SSR)** و **Tailwind CSS v4** است که با ابزار **Vite** بیلد می‌شود.
+
+---
+
+### پیش‌نیازها
+قبل از شروع، مطمئن شوید نرم‌افزارهای زیر روی سیستم نصب باشند:
+- **Node.js**: نسخهٔ `20` یا `22` (پیشنهاد: آخرین نسخهٔ LTS)
+- **مدیریت پکیج**: یکی از ابزارهای `npm`، `pnpm` یا `bun`
+
+برای بررسی نسخه در ترمینال:
+```bash
+node -v
+npm -v
+```
+
+---
+
+### مرحله ۱: نصب پکیج‌ها و کتابخانه‌ها
+وارد پوشهٔ اصلی پروژه شوید و دستور زیر را اجرا کنید:
+
+```bash
+با استفاده از npm
+npm install
+
+یا با استفاده از pnpm
+pnpm install
+
+یا با استفاده از bun
+bun install
+```
+*(تمامی پکیج‌ها از جمله روتینگ، کامپوننت‌های رادیکس، آیکون‌های لوسید و استایل‌های تیل‌ویند خودکار نصب می‌شوند).*
+
+---
+
+### مرحله ۲: اجرای محیط توسعه (Development)
+برای اجرای سایت روی سیستم لوکال:
+
+```bash
+npm run dev
+```
+
+پس از اجرای دستور، آدرس لوکال (معمولاً `http://localhost:8080` یا پورت نمایش‌داده‌شده در ترمینال) را در مرورگر باز کنید. تغییرات کدها به صورت آنی (Hot Reload) نمایش داده می‌شوند.
+
+---
+
+### سایر دستورات کاربردی
+
+- **اجرای تست‌ها (Vitest):**
+  ```bash
+  npm run test
+  ```
+- **بیلد نهایی برای پروداکشن:**
+  ```bash
+  npm run build
+  ```
+- **پیش‌نمایش بیلد پروداکشن:**
+  ```bash
+  npm run preview
+  ```
+```
+
+اگر برنامه‌نویس سؤالی درباره متغیرهای محیطی (`.env`) یا نحوه اتصال اندپوینت‌های
 ## Development
 
 Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
